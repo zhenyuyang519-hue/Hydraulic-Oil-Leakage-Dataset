@@ -1,12 +1,5 @@
 # Hydraulic Oil Leakage Dataset
 
-A high-resolution instance segmentation dataset for hydraulic flange minor oil leakage detection and temporal monitoring, constructed for the paper:
-
-> **YOLO26-PA-IMBE: Two-stage segmentation and mask evolution for distinguishing active minor oil leakage from residual stains**  
-> Jing Yao, Zhenyu Yang, Kedi Tong, Yanan Li, Shaomeng Gu\*, Pei Wang, Shuai Yang, Yupeng Wang  
-> *School of Mechanical Engineering, Yanshan University, Qinhuangdao 066004, China*  
-> (\*Corresponding author: `shaomenggu@ysu.edu.cn`)
-
 ## 1. Dataset Overview
 
 The dataset comprises **2,430 native $4024 \times 3036$ RGB frames** containing **2,652 manually annotated polygon oil instances** captured at an SAE split flange joint (B32-3 / FL20) in a hydraulic press pump-station test rig using a HIKROBOT MV-CS120-10UC industrial camera, 12 mm FA lens, lens-mounted polarizing filter, and diffused LED ring light.
